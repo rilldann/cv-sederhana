@@ -1,0 +1,88 @@
+.partner-list {
+  width: 100%;
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  align-items: center;
+}
+
+.kartu-partner {
+  margin: 0;
+  transition: transform 0.3s ease;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  border: 2px solid transparent;
+}
+
+.kartu-partner:hover {
+  transform: translateY(-8px) scale(1.05);
+  box-shadow: 0 12px 30px rgba(43, 108, 176, 0.2);
+  border-color: #2b6cb0;
+}
+
+.kartu-partner img {
+  width: 60px;
+  height: 60px;
+  border-radius: 12px;
+  object-fit: contain;
+  margin-bottom: 12px;
+  transition: all 0.3s ease;
+  filter: grayscale(20%);
+}
+
+.kartu-partner:hover img {
+  transform: scale(1.1);
+  filter: grayscale(0%);
+}
+
+.kartu-partner p {
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  color: #2d3748;
+  margin: 0;
+  transition: color 0.3s ease;
+}
+
+.kartu-partner:hover p {
+  color: #2b6cb0;
+}
+
+@media screen and (max-width: 991.98px) {
+  .partner-list {
+    gap: 20px;
+  }
+
+  .kartu-partner img {
+    width: 50px;
+    height: 50px;
+  }
+
+  .kartu-partner p {
+    font-size: 12px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .partner-list {
+    gap: 15px;
+  }
+
+  .kartu-partner {
+    padding: 15px;
+  }
+
+  .kartu-partner img {
+    width: 45px;
+    height: 45px;
+  }
+
+  .kartu-partner p {
+    font-size: 11px;
+  }
+}

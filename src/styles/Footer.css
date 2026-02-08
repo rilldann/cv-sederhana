@@ -1,0 +1,39 @@
+#copyright {
+  text-align: center;
+  width: 100%;
+  padding: 30px 0;
+  margin-top: 0;
+  background: linear-gradient(135deg, #0f1419 0%, #1a202c 100%);
+  color: rgba(255, 255, 255, 0.7);
+  font-family: 'Inter', sans-serif;
+  font-size: 0.9rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  position: relative;
+}
+
+#copyright::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent 0%, rgba(43, 108, 176, 0.3) 50%, transparent 100%);
+}
+
+#copyright p {
+  margin: 0;
+  font-weight: 400;
+}
+
+#copyright strong {
+  color: #3182ce;
+  font-weight: 600;
+}
+
+@media screen and (max-width: 768px) {
+  #copyright {
+    padding: 25px 15px;
+    font-size: 0.8rem;
+  }
+}
